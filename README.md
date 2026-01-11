@@ -1,16 +1,22 @@
-# React + Vite
+# biLLM
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**biLLM** is a fast, no-nonsense cost checker for AI tokens. Paste your text, see it tokenized in real-time, and get an instant price breakdown across the best LLMs on the market.
 
-Currently, two official plugins are available:
+## Some Stuff
+- **Interactive Tokenizer**: See exactly how an LLM chops up your text with color-coded highlighting.
+- **Hybrid Model List**: A mix of hand-picked flagships (**GPT 5.2**, **Claude 3.5**, etc.) and auto-discovered popular picks via OpenRouter.
+- **Smart Filters**: No "junk" results. It automatically hides free models, test endpoints, and niche wrappers.
+- **Multi-Currency**: Instant toggle between **EUR (€)** and **USD ($)**.
+- **Side-by-Side View**: Design optimized for comparing costs while you write.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Get it Running Locally
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Built With
+React, Vite, Tailwind, and GPT-Tokenizer. Powered by the OpenRouter API.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Stop guessing your API bill.*
